@@ -1,0 +1,27 @@
+START
+
+Choose Difficulty
+      ↓
+Select Category
+      ↓
+Select Random Word
+      ↓
+Display Hidden Word
+      ↓
+User Guess
+      ↓
+Correct?
+ ├── Yes → Reveal Letter
+ └── No → Lose Life
+      ↓
+Word Complete?
+ ├── Yes → Win
+ └── Continue
+      ↓
+Lives = 0?
+ ├── Yes → Lose
+ └── Continue
+      ↓
+Play Again?
+ ├── Yes
+ └── No

@@ -1,0 +1,47 @@
+PROJECT: CodeAlpha Hangman Game
+
+CORE FEATURES
+--------------
+1. Random word selection
+2. Categories
+   - Technology
+   - Animals
+   - Countries
+
+3. Display category name
+4. Guess one letter at a time
+5. Show hidden word progress
+6. Remaining attempts counter
+7. Win condition
+8. Lose condition
+9. Replay option
+
+ADVANCED FEATURES
+-----------------
+1. Difficulty Levels
+   - Easy = 8 lives
+   - Medium = 6 lives
+   - Hard = 4 lives
+
+2. Hint System
+   - User can request one hint per game
+
+3. ASCII Hangman Drawing
+   - Update after every wrong guess
+
+4. Input Validation
+   - Single alphabet only
+
+5. Duplicate Guess Detection
+
+6. Session Score Tracking
+   - Wins
+   - Losses
+
+CODE REQUIREMENTS
+-----------------
+1. Use functions
+2. Add comments
+3. Beginner-friendly code
+4. Clean console output
+5. Follow Python best practices
